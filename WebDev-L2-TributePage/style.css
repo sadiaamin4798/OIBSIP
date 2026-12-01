@@ -1,0 +1,541 @@
+
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #30352f;
+    background-color: #f8f7f2;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 100vh;
+    background-color: #e9eee7;
+    padding: 140px 8% 50px;
+}
+
+
+    
+/* STICKY NAVBAR */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #e9eee7;
+    padding: 15px 8%;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 700;
+    color: #263d31;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #b58b50;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #34473b;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #b58b50;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 25px auto 20px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.eyebrow {
+    color: #a47d45;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero-text h1 {
+    font-size: clamp(55px, 7vw, 88px);
+    line-height: 1.1;
+    color: #263d31;
+    margin-bottom: 12px;
+}
+
+.hero-text h1 span {
+    color: #b58b50;
+}
+
+.hero-text h2 {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    color: #536456;
+}
+
+.hero-description {
+    max-width: 480px;
+    color: #606b61;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #314c3b;
+    color: white;
+    padding: 13px 27px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #b58b50;
+    transform: translateY(-3px);
+}
+
+.hero-image {
+    flex: 0 1 390px;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    object-position: center 25%;
+    border: 10px solid white;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.image-caption {
+    font-size: 12px;
+    color: #657267;
+    margin-top: 12px;
+    font-style: italic;
+}
+
+
+/* =========================
+   COMMON SECTION STYLING
+========================= */
+
+.section {
+    padding: 90px 10%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    color: #263d31;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.heading-line {
+    width: 65px;
+    height: 3px;
+    background-color: #b58b50;
+    margin: auto;
+}
+
+
+/* =========================
+   BIOGRAPHY SECTION
+========================= */
+
+.about {
+    background-color: #f8f7f2;
+}
+
+.biography {
+    max-width: 850px;
+    margin: auto;
+}
+
+.biography p {
+    color: #626b63;
+    font-size: 16px;
+    margin-bottom: 22px;
+    text-align: justify;
+    line-height: 1.9;
+}
+
+
+/* =========================
+   ACHIEVEMENTS SECTION
+========================= */
+
+.achievements {
+    background-color: #e9eee7;
+}
+
+.timeline {
+    max-width: 800px;
+    margin: auto;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 105px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background-color: #b58b50;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 45px;
+    margin-bottom: 35px;
+    position: relative;
+}
+
+.timeline-year {
+    min-width: 85px;
+    color: #a47d45;
+    font-weight: 700;
+    font-size: 18px;
+    text-align: right;
+}
+
+.timeline-content {
+    background-color: #ffffff;
+    padding: 22px 25px;
+    border-radius: 7px;
+    flex: 1;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
+    position: relative;
+
+    /* Hover animation */
+    transition: all 0.35s ease;
+    cursor: pointer;
+}
+
+/* Achievement card hover effect */
+
+.timeline-content:hover {
+    transform: translateY(-8px) translateX(5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+    background-color: #fffdf8;
+}
+
+/* Timeline dot animation */
+
+.timeline-content::before {
+    transition: transform 0.35s ease;
+}
+
+.timeline-content:hover::before {
+    transform: scale(1.5);
+}
+
+.timeline-content::before {
+    content: "";
+    position: absolute;
+    left: -52px;
+    top: 27px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #b58b50;
+    border: 4px solid #e9eee7;
+}
+
+.timeline-content h3 {
+    color: #314c3b;
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+
+.timeline-content p {
+    color: #6c756d;
+    font-size: 14px;
+}
+
+
+/* =========================
+   QUOTE SECTION
+========================= */
+
+.quote-section {
+    background-color: #314c3b;
+    padding: 85px 10%;
+    text-align: center;
+    color: white;
+}
+
+.quote-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.quote-section .eyebrow {
+    color: #d9b77e;
+}
+
+.quote-mark {
+    font-family: 'Playfair Display', serif;
+    font-size: 85px;
+    color: #d9b77e;
+    height: 65px;
+    line-height: 1;
+}
+
+blockquote {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 4vw, 38px);
+    line-height: 1.5;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+.quote-author {
+    color: #e2c99f;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background-color: #24372c;
+    color: #dce3dc;
+    padding: 45px 15px 25px;
+    text-align: center;
+}
+
+.footer h2 {
+    color: white;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.copyright {
+    color: #aab8ad;
+    margin-top: 25px;
+    font-size: 12px !important;
+}
+
+.image-credit {
+    color: #aab8ad;
+    font-size: 12px !important;
+}
+
+.image-credit a {
+    color: #e2c99f;
+    text-decoration: underline;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+    padding: 150px 6% 40px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 35px;
+        margin-top: 25px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .hero-image img {
+        max-height: 420px;
+    }
+
+    .section {
+        padding: 65px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .timeline::before {
+        left: 72px;
+    }
+
+    .timeline-item {
+        gap: 20px;
+    }
+
+    .timeline-year {
+        min-width: 55px;
+        font-size: 15px;
+    }
+
+    .timeline-content {
+        padding: 18px;
+    }
+
+    .timeline-content::before {
+        left: -31px;
+    }
+
+    .quote-section {
+        padding: 65px 7%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero {
+    padding-top: 165px;
+    } 
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero-text h1 {
+        font-size: 53px;
+    }
+
+    .hero-text h2 {
+        font-size: 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .biography p {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .timeline-item {
+        gap: 12px;
+    }
+
+    .timeline-year {
+        min-width: 45px;
+        font-size: 13px;
+    }
+
+    .timeline::before {
+        left: 55px;
+    }
+
+    .timeline-content {
+        padding: 15px;
+    }
+
+    .timeline-content::before {
+        left: -25px;
+        width: 10px;
+        height: 10px;
+    }
+
+    .timeline-content h3 {
+        font-size: 17px;
+    }
+
+    .timeline-content p {
+        font-size: 13px;
+    }
+
+    blockquote {
+        font-size: 24px;
+    }
+}
