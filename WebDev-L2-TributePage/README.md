@@ -44,8 +44,14 @@ WebDev-L2-TributePage/
 ├── style.css
 ├── image/
 │   └── Marie_Curie.jpg
-├──README.md
-└──.gitignore
+├── screenshots/
+│   ├── hero_section.png
+│   ├── about_section.png
+│   ├── achievements_section.png
+│   ├── quote_and_footer.png
+│   └── mobile-view.png
+├── README.md
+└── .gitignore
 ```
 
 ## How to Run
