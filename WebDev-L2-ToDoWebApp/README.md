@@ -27,13 +27,13 @@ TaskFlow features a modern productivity dashboard with separate sections for pen
 
 ### Desktop View
 
-![TaskFlow Desktop View](Screenshots/desktopview_1.png)
-![TaskFlow Desktop View](Screenshots/desktopview_2.png)
+![TaskFlow Desktop View](screenshots/desktopview_1.png)
+![TaskFlow Desktop View](screenshots/desktopview_2.png)
 
 ### Mobile View
 
-![TaskFlow Mobile View](Screenshots/mobileview_1.png)
-![TaskFlow Mobile View](Screenshots/mobileview_2.png)
+![TaskFlow Mobile View](screenshots/mobileview_1.png)
+![TaskFlow Mobile View](screenshots/mobileview_2.png)
 
 
 ## Technologies Used
