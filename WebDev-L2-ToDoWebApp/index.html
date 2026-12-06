@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="A modern task management application to organize daily activities.">
+
+    <title>TaskFlow | Smart To-Do App</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="app-wrapper">
+
+        <header class="top-header">
+            <a href="#" class="brand">
+                <span class="brand-icon">✓</span>
+                <span>TaskFlow</span>
+            </a>
+
+            <span class="header-label">YOUR PERSONAL WORKSPACE</span>
+        </header>
+
+        <section class="welcome-section">
+            <div>
+                <span class="eyebrow">YOUR DAILY PLANNER</span>
+                <h1>Make today <span>count.</span></h1>
+                <p>Stay focused, stay organized, and get things done.</p>
+            </div>
+
+            <div class="date-card">
+                <span class="date-icon">✦</span>
+                <div>
+                    <span class="date-label">TODAY</span>
+                    <strong id="current-date">Loading...</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="overview-card">
+
+            <div class="overview-info">
+                <span class="overview-label">YOUR PROGRESS</span>
+                <h2>Keep moving forward.</h2>
+                <p id="progress-message">Every small step matters.</p>
+            </div>
+
+            <div class="progress-area">
+                <div class="progress-ring" id="progress-ring">
+                    <div class="progress-inner">
+                        <strong id="progress-percent">0%</strong>
+                        <span>COMPLETED</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="task-entry-section">
+
+            <div class="section-title">
+                <div>
+                    <span class="eyebrow">PLAN YOUR DAY</span>
+                    <h2>Add a new task</h2>
+                </div>
+            </div>
+
+            <form id="task-form" class="task-form">
+
+                <div class="input-wrapper">
+                    <span class="input-icon">✎</span>
+
+                    <input
+                        type="text"
+                        id="task-input"
+                        placeholder="What needs to be done today?"
+                        maxlength="150"
+                        autocomplete="off"
+                        aria-label="Enter a new task"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="add-button">
+                    <span>+</span> Add Task
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="tasks-grid">
+
+            <div class="task-column">
+
+                <div class="list-heading">
+                    <div class="list-title">
+                        <span class="status-dot pending-dot"></span>
+                        <h2>Pending Tasks</h2>
+                    </div>
+
+                    <span class="count-badge" id="pending-count">0</span>
+                </div>
+
+                <ul id="pending-list" class="task-list"></ul>
+
+                <div id="pending-empty" class="empty-state">
+                    <span class="empty-icon">✦</span>
+                    <h3>All caught up?</h3>
+                    <p>Your pending tasks will appear here.</p>
+                </div>
+
+            </div>
+
+            <div class="task-column completed-column">
+
+                <div class="list-heading">
+                    <div class="list-title">
+                        <span class="status-dot completed-dot"></span>
+                        <h2>Completed Tasks</h2>
+                    </div>
+
+                    <span class="count-badge completed-badge" id="completed-count">0</span>
+                </div>
+
+                <ul id="completed-list" class="task-list"></ul>
+
+                <div id="completed-empty" class="empty-state">
+                    <span class="empty-icon">✓</span>
+                    <h3>Nothing completed yet</h3>
+                    <p>Finished tasks will appear here.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="app-footer">
+            <p>Made for better days. <span>✦</span></p>
+            <span>STAY PRODUCTIVE</span>
+        </footer>
+
+    </main>
+
+</body>
+</html>

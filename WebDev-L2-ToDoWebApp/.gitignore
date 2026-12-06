@@ -1,0 +1,20 @@
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Visual Studio Code
+.vscode/
+
+# Temporary Files
+*.log
+*.tmp
+*.bak
+
+# Dependencies (if added in future)
+node_modules/
+
+# Environment Variables
+.env
+.env.local
