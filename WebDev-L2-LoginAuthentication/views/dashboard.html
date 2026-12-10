@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your SecureAuth dashboard">
+    <title>Dashboard | SecureAuth</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <main class="dashboard-container">
+
+        <header class="dashboard-header">
+            <div class="brand">
+                <div class="brand-icon">S</div>
+                <h1>Secure<span>Auth</span></h1>
+            </div>
+
+            <button id="logoutButton" class="logout-button">
+                Logout
+            </button>
+        </header>
+
+        <!-- Account Overview -->
+        <section class="dashboard-card" id="dashboardPage">
+            <div class="dashboard-icon">✓</div>
+
+            <p class="dashboard-label">ACCOUNT OVERVIEW</p>
+
+            <h2>Welcome, <span id="username">User</span>!</h2>
+
+            <p class="dashboard-description">
+                You have successfully logged in to your account.
+            </p>
+
+            <div class="user-details">
+                <div class="detail-item">
+                    <span>Username</span>
+                    <strong id="userDetailName">Loading...</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Email Address</span>
+                    <strong id="userEmail">Loading...</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Account Status</span>
+                    <strong class="status-active">Active</strong>
+                </div>
+            </div>
+
+            <p id="dashboardMessage" class="message" role="alert"></p>
+        </section>
+
+        <!-- Delete Account Section -->
+        <section class="delete-account-section">
+
+            <div class="delete-account-info">
+                <h3>Delete Account</h3>
+
+                <p>
+                    Permanently delete your account and all associated
+                    information. This action cannot be undone.
+                </p>
+            </div>
+
+            <button
+                type="button"
+                id="deleteAccountButton"
+                class="delete-account-button">
+                Delete My Account
+            </button>
+
+            <div id="deleteAccountForm" class="delete-account-form" hidden>
+
+                <label for="deletePassword">
+                    Confirm your password
+                </label>
+
+                <input
+                    type="password"
+                    id="deletePassword"
+                    placeholder="Enter your current password"
+                    autocomplete="current-password"
+                >
+
+                <div class="delete-actions">
+
+                    <button type="button" id="confirmDeleteButton">
+                        Confirm Deletion
+                    </button>
+
+                    <button type="button" id="cancelDeleteButton">
+                        Cancel
+                    </button>
+
+                </div>
+            </div>
+
+            <p id="deleteMessage" class="message" role="alert"></p>
+
+        </section>
+
+        <footer class="dashboard-footer">
+            <p>SecureAuth &copy; 2026. All rights reserved.</p>
+        </footer>
+
+    </main>
+
+    <script src="/script.js"></script>
+</body>
+</html>
